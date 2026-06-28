@@ -1,0 +1,90 @@
+/* Footer Background and general text */
+.custom-footer {
+    background-color: #f9f9f9; /* Soft, light background */
+    border-top: 1px solid #eaeaea; /* Subtle line to separate it from the content above */
+}
+
+.footer-text {
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+/* Footer Logo Styling */
+.footer-logo {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Brand Identity */
+.text-primary-theme {
+    color: #006064; /* Matching your Navbar Teal color */
+}
+
+.footer-brand .brand-text {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #006064;
+}
+
+/* Titles for columns */
+.footer-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 1.2rem;
+}
+
+/* Navigation Links */
+.footer-links li {
+    margin-bottom: 0.75rem;
+}
+
+.footer-links a {
+    color: #6c757d; /* Bootstrap text-muted */
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #006064; /* Highlights in teal on hover */
+    text-decoration: underline;
+}
+
+/* Social Media Icons */
+.social-links {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    background-color: #ffffff;
+    color: #6c757d;
+    border-radius: 50%;
+    text-decoration: none;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+    background-color: #006064;
+    color: #ffffff;
+    transform: translateY(-3px); /* Slight lift effect */
+}
+
+/* Bottom divider line */
+.footer-divider {
+    border-color: #ddd;
+    opacity: 0.5;
+    margin-bottom: 1.5rem;
+}
+
+.copyright-text {
+    font-size: 0.85rem;
+}

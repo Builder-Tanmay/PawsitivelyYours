@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Luna",
+    "breed": "Golden Retriever",
+    "age": "2 years",
+    "isNew": true,
+    "imageTags": ["Golden Retriever"],
+    "traits": ["Active", "Good with Kids"],
+    "image": "https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 2,
+    "name": "Oliver",
+    "breed": "Tabby Cat",
+    "age": "4 years",
+    "isNew": false,
+    "imageTags": ["Tabby Cat"],
+    "traits": ["Calm", "Indoor"],
+    "image": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 3,
+    "name": "Cooper",
+    "breed": "Beagle Mix",
+    "age": "1 year",
+    "isNew": false,
+    "imageTags": ["Beagle Mix"],
+    "traits": ["High Energy", "Smart"],
+    "image": "https://www.dailypaws.com/thmb/ULT8jkWTSsa4BNDUjZIE-e150os=/528x700/filters:no_upscale():max_bytes(150000):strip_icc():focal(737x639:739x641)/basset-coat-luckythebagelhound-2000-198c36807afb452fa8b7bd73235d9d3c.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Bella",
+    "breed": "Siamese Cat",
+    "age": "5 years",
+    "isNew": false,
+    "imageTags": ["Siamese Cat"],
+    "traits": ["Gentle", "Affectionate"],
+    "image": "https://images.unsplash.com/photo-1513245543132-31f507417b26?auto=format&fit=crop&w=600&q=80"
+  }
+]

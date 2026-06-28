@@ -1,0 +1,340 @@
+/* Background */
+.about-section {
+    background-color: #fcfaf8; /* A very warm, soft off-white to contrast with other sections */
+}
+
+/* Image Styling & Wrapper */
+.about-image-wrapper {
+    position: relative;
+    padding-right: 20px;
+    padding-bottom: 20px;
+}
+
+.about-image {
+    border-radius: 20px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Floating Badge */
+.experience-badge {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    background-color: #006064; /* Teal branding */
+    color: #ffffff;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 10px rgba(0, 96, 100, 0.3);
+    text-align: center;
+    border: 2px solid #fcfaf8; /* Creates a cutout effect against the background */
+}
+
+.experience-badge .years {
+    display: block;
+    font-size: 2rem;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.experience-badge .text {
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Typography */
+.about-subtitle {
+    color: #116c50; /* Slightly lighter green/teal for the subtitle */
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.about-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #222;
+    line-height: 1.2;
+}
+
+.about-text {
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
+
+/* Icon List */
+.icon-box {
+    width: 45px;
+    height: 45px;
+    min-width: 45px;
+    background-color: #e8f3ef; /* Soft green background */
+    color: #006064;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+}
+
+.font-sm {
+    font-size: 0.9rem;
+}
+
+/* Custom Button */
+.custom-about-btn {
+    background-color: transparent !important;
+    color: #006064 !important;
+    border: 2px solid #006064 !important;
+    padding: 10px 30px !important;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+}
+
+.custom-about-btn:hover {
+    background-color: #006064 !important;
+    color: #ffffff !important;
+    transform: translateY(-2px);
+}
+/* Ensure the video fills the space without stretching */
+.about-video {
+    width: 100%;
+    object-fit: cover;
+} 
+
+/* ============================================================================================================================== */
+
+/* SUCCESS STORIES */
+/* Section Background */
+.success-stories-section {
+    background-color: #ffffff; /* Clean white background */
+    border-top: 1px solid #eaeaea;
+}
+
+/* Typography for Headers */
+.success-subtitle {
+    color: #116c50; /* Brand green */
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.success-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 15px;
+}
+
+/* Story Card Styling */
+.story-card {
+    background-color: #fcfaf8; /* Soft off-white for the card itself */
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.story-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 96, 100, 0.1);
+}
+
+/* Image & Quote Badge */
+.story-image-wrapper {
+    position: relative;
+    width: 100%;
+    height: 240px;
+}
+
+.story-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.quote-badge {
+    position: absolute;
+    bottom: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 45px;
+    height: 45px;
+    background-color: #006064; /* Brand Teal */
+    color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    border: 4px solid #fcfaf8; /* Matches the card background to look cut-out */
+    z-index: 2;
+}
+
+/* Text Content Styling */
+.story-content {
+    padding-top: 35px !important; /* Extra padding to make room for the floating badge */
+}
+
+.story-quote {
+    font-size: 1.05rem;
+    font-style: italic;
+    color: #444;
+    line-height: 1.6;
+}
+
+.story-divider {
+    width: 50px;
+    border-top: 2px solid #006064;
+    opacity: 0.3;
+}
+
+.story-pet-name {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 5px;
+}
+
+.story-family {
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* ============================================================================================================================== */
+
+/* --- SHARED SECTION STYLES --- */
+.section-heading {
+    color: #002526;
+    font-weight: 800;
+    font-size: 2.2rem;
+    margin-bottom: 8px;
+}
+
+.section-subheading {
+    color: #666666;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+/* --- ADOPTION JOURNEY STYLES --- */
+.adoption-journey-section {
+    background-color: #ffffff;
+    border-bottom: 1px solid #eaeaea;
+}
+
+.journey-step {
+    border-right: 1px solid #eaeaea;
+    padding: 0 30px;
+}
+
+.journey-step.border-0 {
+    border-right: none;
+}
+
+.step-number {
+    font-size: 3.5rem;
+    font-weight: 800;
+    color: #f2f8f8; /* Very light teal background for the number */
+    text-shadow: -1px -1px 0 #006064, 1px -1px 0 #006064, -1px 1px 0 #006064, 1px 1px 0 #006064; /* Creates an outline effect */
+    margin-bottom: 10px;
+    line-height: 1;
+}
+
+.step-title {
+    color: #006064;
+    font-weight: 700;
+    font-size: 1.25rem;
+    margin-bottom: 15px;
+}
+
+.step-text {
+    color: #6c757d;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* --- MEET THE TEAM STYLES --- */
+.team-section {
+    background-color: #f2f8f8; /* Soft background to contrast with the white journey section */
+}
+
+.team-member-card {
+    padding: 20px;
+    cursor: default;
+}
+
+.team-img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #006064;
+    padding: 4px; /* Creates a clean white ring inside the teal border */
+    background-color: #ffffff;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease;
+}
+
+/* Gentle image lift on hover */
+.team-member-card:hover .team-img {
+    transform: translateY(-5px);
+}
+
+.team-name {
+    color: #002526;
+    font-weight: 700;
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+}
+
+.team-role {
+    color: #006064;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 767px) {
+    .journey-step {
+        border-right: none;
+        border-bottom: 1px solid #eaeaea;
+        padding: 30px 15px;
+    }
+    
+    .journey-step.border-0 {
+        border-bottom: none;
+    }
+}
+/* Full Story Modal */
+.story-modal-card {
+    background: #ffffff;
+    border-radius: 16px;
+    max-width: 600px;
+    width: 100%;
+    max-height: 85vh;
+    overflow-y: auto;
+    position: relative;
+    padding: 40px 36px;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.3);
+}
+
+.story-modal-title {
+    font-family: 'Fraunces', Georgia, serif;
+    color: #1a1a1a;
+    margin-bottom: 18px;
+}
+
+.story-modal-card p {
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 16px;
+}

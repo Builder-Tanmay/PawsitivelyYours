@@ -1,0 +1,599 @@
+/* Container holds everything and hides any video overflow */
+:root {
+    --primary-color: #006064; /* Teal color from your image */
+    --secondary-color: #004d4f; /* Slightly darker teal for hover effects */
+    --overlay-color: rgba(0, 0, 0, 0.45); /* Semi-transparent black overlay */
+    --text-color: #ffffff; /* White text for contrast */
+    --button-hover-shadow: rgba(0, 0, 0, 0.2); /* Shadow for button hover effect */
+}
+.hero-container {
+    position: relative;
+    width: 100%;
+    height: 100vh; /* Takes up 100% of the viewport height */
+    display: flex;
+    align-items: flex-end; /* Push content to the bottom, Moncler-style */
+    justify-content: center;
+    overflow: hidden;
+}
+
+/* Video styling to fill the background */
+.hero-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures video scales beautifully without squishing */
+    z-index: -1; /* Pushes video to the very back */
+    filter: brightness(1.18) contrast(1.12) saturate(1.15);
+}
+
+/* Semi-transparent black overlay for text contrast */
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.32); /* Adjust the 0.45 up or down to make it darker or lighter */
+    z-index: 0;
+}
+
+/* Text sits at the bottom of the hero, Moncler-style */
+.hero-content {
+    position: relative;
+    z-index: 1;
+    color: #ffffff;
+    max-width: 800px;
+    width: 100%;
+    padding: 0 40px 140px;
+    text-align: center;
+}
+
+.hero-title {
+    font-size: 3.2rem;
+    font-weight: 500;
+    margin-bottom: 12px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.6); /* Adds a subtle shadow for maximum readability */
+}
+
+.hero-subtitle {
+    font-size: 1.2rem;
+    font-weight: 300;
+    margin-bottom: 25px;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.6);
+}
+
+@media (max-width: 576px) {
+    .hero-content { padding: 0 20px 90px; }
+    .hero-title { font-size: 2.2rem; }
+}
+
+.hero-title-accent {
+    color: #4fd1c5;
+}
+
+/* Custom button styled to match your #006064 teal brand color */
+.custom-hero-btn  {
+    background-color: #006064 !important; 
+    color: #ffffff !important;
+    padding: 12px 35px !important;
+    font-size: 1.2rem !important;
+    font-weight: 600 !important;
+    border-radius: 50px !important;
+    border: none  !important;
+    text-decoration: none !important;
+    transition: all 0.3s ease !important;
+}
+
+.custom-hero-btn:hover {
+    background-color: #004d4f !important; /* Slightly darker teal on hover */
+    color: #ffffff !important;
+    transform: translateY(-2px) !important; /* Tiny lift effect on hover */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2) !important;
+}
+
+/* HERO SECTION ENDS HERE */
+/*  ============================================================================================================================ */
+/* Container with a simple top/bottom border to frame the section */
+.authentic-stats-section {
+    background-color: #f2f8f8; /* A very soft, subtle tint of your teal brand color */
+    border-top: 1px solid #e0ecec; /* Softened border to match the background */
+    border-bottom: 1px solid #e0ecec;
+    padding: 60px 0;
+}
+
+/* Dividing lines between the stats on desktop */
+.stat-item {
+    border-right: 1px solid #d1e3e3; /* A slightly darker teal-grey for the dividers */
+    padding: 10px 0;
+    cursor: default; 
+}
+.stat-item:hover .stat-value {
+    color: #003638; 
+    transform: translateY(-3px) scale(1.02); 
+}
+
+/* Remove the right border on the very last item */
+.stat-item.border-0 {
+    border-right: none;
+}
+
+/* The Numbers */
+.stat-value {
+    color: #006064; 
+    font-size: 2.8rem;
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 5px;
+    display: inline-block; 
+    transition: all 0.3s ease; 
+}
+
+/* The Labels */
+.stat-name {
+    color: #666666;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Mobile Responsiveness */
+/* Mobile Responsiveness */
+@media (max-width: 767px) {
+    .stat-item {
+        border-right: none;
+        margin-bottom: 20px;
+    }
+    
+    .stat-value {
+        font-size: 2.2rem;
+    }
+}
+/*  ============================================================================================================================ */
+
+.featured-friends-section {
+    background-color: #ffffff;
+}
+
+.section-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #333;
+}
+
+.view-all-link {
+    color: #116c50; 
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 0.95rem;
+}
+
+.view-all-link:hover {
+    color: #0b4b37;
+    text-decoration: underline;
+}
+
+.friend-card {
+    background: #ffffff;
+    border: 1px solid #eaeaea;
+    border-radius: 16px;
+    overflow: hidden;
+    transition: box-shadow 0.3s ease;
+}
+
+.friend-card:hover {
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.image-wrapper {
+    position: relative;
+    width: 100%;
+    height: 280px;
+    overflow: hidden;
+}
+
+.friend-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.friend-card:hover .friend-image {
+    transform: scale(1.05); 
+}
+
+.heart-btn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: #ffffff;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    cursor: pointer;
+    z-index: 2;
+    transition: transform 0.2s ease;
+}
+
+.heart-btn:hover {
+    transform: scale(1.1);
+}
+
+.heart-btn i {
+    font-size: 1.1rem;
+    color: #888; 
+}
+
+.heart-btn i.text-danger {
+    color: #ff4d4f !important; 
+}
+
+.image-tags {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    display: flex;
+    gap: 8px;
+    z-index: 2;
+}
+
+.tag-pill {
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.tag-new {
+    background-color: #116c50 ; 
+    color: #ffffff;
+}
+
+.tag-standard {
+    background-color: rgba(255, 255, 255, 0.9);
+    color: #333;
+}
+
+.pet-name {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 2px;
+}
+
+.pet-details {
+    font-size: 0.9rem;
+}
+
+.traits-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.trait-pill {
+    background-color: #e8f3ef !important; 
+    color: #116c50 !important; 
+    padding: 4px 12px;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+.view-profile-btn {
+    width: 100%;
+    background-color: #116c50  !important;
+    color: #ffffff !important;
+    border: 2px solid #116c50;
+    font-weight: 600 !important;
+    border-radius: 8px;
+    padding: 10px;
+    transition: all 0.3s ease;
+}
+
+.view-profile-btn:hover {
+    background-color: #044431 !important;
+    color: #ffffff !important;
+}
+
+/*  ============================================================================================================================ */
+
+/* How It Works Section */
+
+/* Wrapper Background */
+.how-it-works-wrapper {
+    background-color: #f9f9f9; /* Soft gray to contrast with white sections */
+    border-top: 1px solid #eaeaea;
+}
+
+/* Header Typography */
+.process-subtitle {
+    color: #116c50; /* Brand green/teal */
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.process-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 15px;
+}
+
+/* Step Card Container (for relative positioning) */
+.step-card-container {
+    position: relative;
+    z-index: 2;
+}
+
+/* The Card itself */
+.step-card {
+    background: transparent;
+    transition: transform 0.3s ease;
+}
+
+.step-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Step Number floating at the top left */
+.step-number {
+    position: absolute;
+    top: 10px;
+    left: 20px;
+    font-size: 4rem;
+    font-weight: 800;
+    color: rgba(0, 96, 100, 0.08); /* Very faint teal watermark */
+    line-height: 1;
+    z-index: -1;
+}
+
+/* Icon Styling */
+.step-icon-wrapper {
+    width: 80px;
+    height: 80px;
+    background-color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+    border: 2px solid #e8f3ef;
+}
+
+.step-icon {
+    font-size: 1.8rem;
+    color: #006064; /* Brand teal */
+    transition: transform 0.3s ease;
+}
+
+/* Hover effects for the icon */
+.step-card:hover .step-icon-wrapper {
+    background-color: #006064;
+    border-color: #006064;
+}
+
+.step-card:hover .step-icon {
+    color: #ffffff;
+    transform: scale(1.1); /* Slight zoom on hover */
+}
+
+/* Text Content */
+.step-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #333;
+}
+
+.step-description {
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* Connecting Line for Desktop */
+.connecting-line {
+    position: absolute;
+    top: 35%;
+    left: 10%;
+    width: 80%;
+    height: 2px;
+    background: dashed 2px #d1d5db; /* Dashed gray line */
+    z-index: 1;
+}
+
+/* Hide the connecting line on smaller screens where cards stack */
+@media (max-width: 991px) {
+    .connecting-line {
+        display: none !important;
+    }
+}
+
+/*  ============================================================================================================================ */
+/* Reviews Section Background */
+.reviews-section {
+    background-color: #f4f9f9; /* A very light teal/grey to separate it from pure white sections */
+}
+
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #006064;
+}
+
+/* The Review Card */
+.review-card {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 40px 30px;
+    position: relative;
+    overflow: hidden;
+    border-top: 5px solid #006064; /* Brand color accent */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover Effect for Cards */
+.review-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0, 96, 100, 0.1) !important;
+}
+
+/* Large Background Quote Icon */
+.background-quote {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 5rem;
+    color: rgba(0, 96, 100, 0.05); /* Extremely light teal */
+    z-index: 0;
+    transform: rotate(10deg);
+}
+
+/* Keep text above the background icon */
+.relative-content {
+    position: relative;
+    z-index: 1;
+}
+
+.review-text {
+    font-size: 1.1rem;
+    color: #444;
+    font-style: italic;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+/* Reviewer Profile Section */
+.reviewer-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+}
+
+.reviewer-img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #006064;
+    padding: 2px;
+}
+
+.reviewer-name {
+    font-weight: 700;
+    color: #002526;
+}
+
+.reviewer-pet {
+    font-weight: 500;
+    color: #006064 !important;
+}
+
+/* CREATIVE TOUCH: Elevate the middle card slightly on desktop */
+@media (min-width: 992px) {
+    .review-column:nth-child(2) {
+        transform: translateY(-20px);
+    }
+}
+/* ===== Featured Friends — Inline Mini Profile Modal ===== */
+.profile-modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 20, 22, 0.6);
+    backdrop-filter: blur(3px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1050;
+    padding: 20px;
+}
+
+.profile-modal-card {
+    background: #ffffff;
+    border-radius: 14px;
+    max-width: 460px;
+    width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+    position: relative;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.3);
+}
+
+.profile-modal-close {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    background: rgba(255,255,255,0.95);
+    border: none;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    font-size: 1rem;
+    line-height: 1;
+    color: #1a1a1a;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.profile-modal-img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 14px 14px 0 0;
+}
+
+.profile-modal-body {
+    padding: 24px;
+}
+
+.profile-modal-body h3 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-size: 1.6rem;
+    margin-bottom: 2px;
+    color: #1a1a1a;
+}
+
+.profile-modal-meta {
+    color: #888;
+    font-size: 0.9rem;
+    margin-bottom: 14px;
+}
+
+.profile-modal-bio {
+    color: #555;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.adopt-modal-btn {
+    background-color: #006064 !important;
+    color: #ffffff !important;
+    font-weight: 600 !important;
+    padding: 12px !important;
+    border-radius: 8px !important;
+    border: none !important;
+    transition: 0.3s !important;
+}
+
+.adopt-modal-btn:hover {
+    background-color: #004d4f !important;
+}

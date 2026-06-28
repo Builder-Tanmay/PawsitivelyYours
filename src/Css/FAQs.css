@@ -1,0 +1,104 @@
+.faq-container {
+    padding: 60px 20px;
+    background-color: #f4f9f9;
+}
+
+.faq-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.faq-header h1 {
+    color: #006064;
+    font-weight: 800;
+}
+
+.faq-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.faq-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #e0ecec;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover Effect */
+.faq-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0, 96, 100, 0.1);
+}
+
+.faq-icon {
+    width: 40px;
+    height: 40px;
+    background: #e0f2f1;
+    color: #006064;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.faq-card h3 {
+    color: #002526;
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+}
+
+.faq-card p {
+    color: #666;
+    line-height: 1.6;
+    margin: 0;
+}
+/* Search Bar */
+.faq-search {
+    margin-top: 20px;
+    padding: 12px 20px;
+    width: 100%;
+    max-width: 400px;
+    border-radius: 25px;
+    border: 2px solid #e0ecec;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.faq-search:focus {
+    border-color: #006064;
+}
+
+/* Contact Box */
+.faq-contact-box {
+    margin-top: 60px;
+    text-align: center;
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    border: 1px solid #e0ecec;
+}
+
+.contact-btn {
+    margin-top: 15px;
+    padding: 12px 30px;
+    background: #006064;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-block;
+    text-decoration: none;
+    transition: background 0.3s;
+}
+
+.contact-btn:hover {
+    background: #004d4f;
+}

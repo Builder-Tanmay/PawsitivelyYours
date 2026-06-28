@@ -1,0 +1,92 @@
+/* 1. Navbar Container */
+.custom-navbar {
+    background-color: #ffffff !important;
+    border-bottom: 1px solid #e8e8e8 !important;
+    padding: 0.2rem 0 !important; /* Minimized padding to keep navbar tight */
+    overflow: visible !important; 
+}
+
+/* 2. Logo and Brand Alignment */
+.navbar-brand {
+    display: flex !important;
+    align-items: center !important;
+    gap: 5px !important; /* REDUCED: Pulls the text closer to the logo */
+    margin-left: 0 !important;
+    height: 70px !important; /* Standardized height for the brand area */
+}
+
+/* 3. The Large Logo */
+.logo-image {
+    height: 85px !important; /* You can increase this further if needed */
+    width: 85px !important;  
+    object-fit: contain !important;
+    position: relative !important;
+    z-index: 1000 !important;
+}
+
+/* 4. The Brand Text */
+.brand-text {
+    font-size: 1.6rem !important; /* Slightly larger text */
+    font-weight: 700 !important;
+    color: #006064 !important;
+    letter-spacing: -0.5px !important;
+    white-space: nowrap; /* Prevents text from wrapping */
+}
+
+/* 5. Navigation Links Alignment */
+.navbar-nav {
+    display: flex !important;
+    align-items: center !important;
+    gap: 20px !important;
+}
+
+.nav-link {
+    color: #333 !important;
+    font-weight: 500 !important;
+    font-size: 1.05rem !important;
+}
+
+.nav-link:hover {
+    color: #006064 !important;
+}
+
+/* 5b. Adopt Now CTA button in navbar */
+.nav-adopt-btn {
+    background-color: #006064 !important;
+    color: #ffffff !important;
+    font-weight: 600 !important;
+    font-size: 0.95rem !important;
+    padding: 9px 22px !important;
+    border-radius: 30px !important;
+    text-decoration: none !important;
+    transition: all 0.3s ease !important;
+    display: inline-flex !important;
+    align-items: center !important;
+}
+
+.nav-adopt-btn:hover {
+    background-color: #004d4f !important;
+    color: #ffffff !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 6px 14px rgba(0, 96, 100, 0.3) !important;
+}
+.brand-text {
+    margin-left: -10px !important; /* Tucks the text closer to the logo */
+}
+
+/* 4. Mobile Responsiveness */
+@media (max-width: 991px) {
+    .navbar-collapse {
+        background-color: #ffffff !important;
+        padding: 20px !important;
+        margin-top: 15px !important;
+        border-radius: 10px !important;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+        text-align: center !important;
+    }
+
+    .navbar-nav {
+        gap: 15px !important;
+        align-items: center !important;
+    }
+}

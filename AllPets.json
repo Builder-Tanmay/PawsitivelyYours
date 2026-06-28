@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "name": "Buddy",
+    "species": "Dog",
+    "breed": "Golden Retriever",
+    "age": "3 Years",
+    "gender": "Male",
+    "image": "https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=600&h=600&q=80",
+    "traits": ["Friendly", "Active", "Loyal"]
+  },
+  {
+    "id": 2,
+    "name": "Mittens",
+    "species": "Cat",
+    "breed": "Domestic Shorthair",
+    "age": "2 Years",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=600&h=600&q=80",
+    "traits": ["Cuddly", "Indoor", "Calm"]
+  },
+  {
+    "id": 3,
+    "name": "Charlie",
+    "species": "Dog",
+    "breed": "Beagle Mix",
+    "age": "1 Year",
+    "gender": "Male",
+    "image": "https://images.unsplash.com/photo-1537151608804-ea2d14a01f87?auto=format&fit=crop&w=600&h=600&q=80",
+    "traits": ["Curious", "High Energy", "Smart"]
+  },
+  {
+    "id": 4,
+    "name": "Cleo",
+    "species": "Cat",
+    "breed": "Siamese",
+    "age": "4 Years",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1513245543132-31f507417b26?auto=format&fit=crop&w=600&h=600&q=80",
+    "traits": ["Vocal", "Affectionate", "Gentle"]
+  },
+  {
+    "id": 5,
+    "name": "Sunny",
+    "species": "Bird",
+    "breed": "Cockatiel",
+    "age": "2 Years",
+    "gender": "Male",
+    "image": "https://images.unsplash.com/photo-1616231929388-7e23116fc53e?auto=format&fit=crop&w=600&h=600&q=80",
+    "traits": ["Whistler", "Social", "Friendly"]
+  },
+  {
+    "id": 6,
+    "name": "Thumper",
+    "species": "Rabbit",
+    "breed": "Holland Lop",
+    "age": "1 Year",
+    "gender": "Male",
+    "image": "https://images.unsplash.com/photo-1585110396000-c9fd45c26b70?auto=format&fit=crop&w=600&h=600&q=80",
+    "traits": ["Gentle", "Shy", "Soft"]
+  },
+  {
+    "id": 7,
+    "name": "Bella",
+    "species": "Dog",
+    "breed": "French Bulldog",
+    "age": "5 Years",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=600&h=600&q=80",
+    "traits": ["Chill", "Loyal", "Apartment Friendly"]
+  },
+  {
+    "id": 8,
+    "name": "Leo",
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "age": "3 Years",
+    "gender": "Male",
+    "image": "https://images.unsplash.com/photo-1533738363-b7f9aef128ce?auto=format&fit=crop&w=600&h=600&q=80",
+    "traits": ["Fluffy", "Gentle Giant", "Playful"]
+  },
+  {
+    "id": 9,
+    "name": "Kiwi",
+    "species": "Bird",
+    "breed": "Parakeet",
+    "age": "6 Months",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1522851493126-728ed9e9df74?auto=format&fit=crop&w=600&h=600&q=80",
+    "traits": ["Chatterbox", "Colorful", "Active"]
+  },
+  {
+    "id": 10,
+    "name": "Daisy",
+    "species": "Dog",
+    "breed": "Poodle Mix",
+    "age": "2 Years",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=600&h=600&q=80",
+    "traits": ["Smart", "Hypoallergenic", "Trainable"]
+  },
+  {
+    "id": 11,
+    "name": "Shadow",
+    "species": "Cat",
+    "breed": "Black Domestic",
+    "age": "1 Year",
+    "gender": "Male",
+    "image": "https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=600&h=600&q=80",
+    "traits": ["Playful", "Sleek", "Curious"]
+  },
+  {
+    "id": 12,
+    "name": "Barnaby",
+    "species": "Dog",
+    "breed": "Basset Hound",
+    "age": "4 Years",
+    "gender": "Male",
+    "image": "https://images.unsplash.com/photo-1598133894008-61f7f98c53f7?auto=format&fit=crop&w=600&h=600&q=80",
+    "traits": ["Lazy", "Foodie", "Snuggler"]
+  },
+  {
+    "id": 13,
+    "name": "Luna",
+    "species": "Cat",
+    "breed": "Persian",
+    "age": "6 Years",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1513360371669-4adf3dd7dff8?auto=format&fit=crop&w=600&h=600&q=80",
+    "traits": ["Relaxed", "Needs Grooming", "Quiet"]
+  },
+  {
+    "id": 14,
+    "name": "Peanut",
+    "species": "Small Pet",
+    "breed": "Guinea Pig",
+    "age": "1 Year",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1589952283406-b53a7d1347e8?auto=format&fit=crop&w=600&h=600&q=80",
+    "traits": ["Squeaky", "Social", "Loves Veggies"]
+  },
+  {
+    "id": 15,
+    "name": "Max",
+    "species": "Dog",
+    "breed": "Siberian Husky",
+    "age": "3 Years",
+    "gender": "Male",
+    "image": "https://images.unsplash.com/photo-1605568420105-beb2caed59ba?auto=format&fit=crop&w=600&h=600&q=80",
+    "traits": ["Energetic", "Vocal", "Athletic"]
+  },
+  {
+    "id": 16,
+    "name": "Chloe",
+    "species": "Cat",
+    "breed": "Orange Tabby",
+    "age": "2 Years",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1519052537078-e6302a4968d4?auto=format&fit=crop&w=600&h=600&q=80",
+    "traits": ["Hunter", "Independent", "Sassy"]
+  },
+  {
+    "id": 17,
+    "name": "Sky",
+    "species": "Bird",
+    "breed": "Blue Macaw",
+    "age": "10 Years",
+    "gender": "Male",
+    "image": "https://images.unsplash.com/photo-1552728089-571661642590?auto=format&fit=crop&w=600&h=600&q=80",
+    "traits": ["Intelligent", "Loud", "Long Lifespan"]
+  },
+  {
+    "id": 18,
+    "name": "Oreo",
+    "species": "Rabbit",
+    "breed": "Dutch Rabbit",
+    "age": "2 Years",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1591382386627-349b692688dc?auto=format&fit=crop&w=600&h=600&q=80",
+    "traits": ["Curious", "Fast", "Indoor Only"]
+  },
+  {
+    "id": 19,
+    "name": "Ruby",
+    "species": "Dog",
+    "breed": "Dachshund",
+    "age": "1 Year",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1612536057832-2ce7def13060?auto=format&fit=crop&w=600&h=600&q=80",
+    "traits": ["Stubborn", "Loving", "Burrower"]
+  },
+  {
+    "id": 20,
+    "name": "Nibbles",
+    "species": "Small Pet",
+    "breed": "Syrian Hamster",
+    "age": "6 Months",
+    "gender": "Male",
+    "image": "https://images.unsplash.com/photo-1425082661705-1834bfd0999c?auto=format&fit=crop&w=600&h=600&q=80",
+    "traits": ["Night Owl", "Active", "Solitary"]
+  }
+]
