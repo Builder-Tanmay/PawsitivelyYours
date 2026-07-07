@@ -2,19 +2,31 @@ import { Link, useNavigate } from "react-router-dom";
 import "../Css/Home.css";
 import vid from "../video/hero.mp4";
 import React, { useState } from 'react';
+import { useAuth } from '../context/AuthContext';
+
+
+const placeholderFor = (breed) => {
+  const svg = `<svg xmlns='http://www.w3.org/2000/svg' width='600' height='600'>
+    <rect width='100%' height='100%' fill='#e8f3ef'/>
+    <text x='50%' y='46%' font-family='sans-serif' font-size='90' text-anchor='middle' fill='#006064'>🐾</text>
+    <text x='50%' y='62%' font-family='sans-serif' font-size='32' text-anchor='middle' fill='#006064'>${breed}</text>
+  </svg>`;
+  return `data:image/svg+xml;utf8,${encodeURIComponent(svg)}`;
+};
 
 const featuredPets = [
   { id: 1, name: "Buddy", breed: "Golden Retriever", age: "3 Years", image: "https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=600&h=600&q=80", traits: ["Friendly", "Active"], isNew: true, bio: "Buddy greets everyone like a long-lost friend. He loves fetch, long walks, and curling up by your feet after a big play session." },
   { id: 2, name: "Mittens", breed: "Domestic Shorthair", age: "2 Years", image: "https://images.unsplash.com/photo-1543852786-1cf6624b9987?auto=format&fit=crop&w=600&h=600&q=80", traits: ["Cuddly", "Calm"], isNew: false, bio: "Mittens is a gentle lap cat who purrs the moment you sit down. Perfect for a quiet home that loves cozy evenings." },
-  { id: 3, name: "Sunny", breed: "Cockatiel", age: "2 Years", image: "https://images.unsplash.com/photo-1644319037301-26243bed1485?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Q29ja2F0aWVsfGVufDB8fDB8fHww", traits: ["Social", "Whistler"], isNew: true, bio: "Sunny loves to whistle along to music and will happily perch on your shoulder while you work from home." },
+  { id: 3, name: "Sunny", breed: "Cockatiel", age: "2 Years", image: "https://images.unsplash.com/photo-1444464666168-49d633b86797?auto=format&fit=crop&w=600&h=600&q=80", traits: ["Social", "Whistler"], isNew: true, bio: "Sunny loves to whistle along to music and will happily perch on your shoulder while you work from home." },
   { id: 4, name: "Luna", breed: "Persian Cat", age: "6 Years", image: "https://images.unsplash.com/photo-1533743983669-94fa5c4338ec?auto=format&fit=crop&w=600&h=600&q=80", traits: ["Quiet", "Relaxed"], isNew: false, bio: "Luna is a serene companion who enjoys sunny windowsills and gentle grooming sessions. A calm presence for any home." },
 ];
 
 function Home() {
   const navigate = useNavigate();
+  const { user} = useAuth();
   const [favorites, setFavorites] = useState([]);
   const [activePet, setActivePet] = useState(null);
-
+ 
   const steps = [
     { id: 1, icon: "fa-solid fa-magnifying-glass", title: "Find Your Match", description: "Browse our network of lovable pets to find the furry friend that fits perfectly into your lifestyle." },
     { id: 2, icon: "fa-regular fa-clipboard", title: "Submit Application", description: "Fill out a quick adoption form to tell us a bit about your home, experience, and what you're looking for." },
@@ -78,7 +90,7 @@ function Home() {
               <div key={pet.id} className="col-12 col-md-6 col-lg-3">
                 <div className="friend-card h-100 d-flex flex-column">
                   <div className="image-wrapper">
-                    <img src={pet.image} alt={pet.name} className="friend-image" />
+                    <img src={pet.image} alt={pet.name} className="friend-image" onError={(e) => { e.target.onerror = null; e.target.src = placeholderFor(pet.breed); }} />
                     <button className="heart-btn" onClick={() => toggleFavorite(pet.id)}>
                       <i className={`fa-heart ${favorites.includes(pet.id) ? 'fa-solid text-danger' : 'fa-regular'}`}></i>
                     </button>
@@ -111,7 +123,7 @@ function Home() {
             <button className="profile-modal-close" onClick={() => setActivePet(null)}>
               <i className="fa-solid fa-xmark"></i>
             </button>
-            <img src={activePet.image} alt={activePet.name} className="profile-modal-img" />
+            <img src={activePet.image} alt={activePet.name} className="profile-modal-img" onError={(e) => { e.target.onerror = null; e.target.src = placeholderFor(activePet.breed); }} />
             <div className="profile-modal-body">
               <h3>{activePet.name}</h3>
               <p className="profile-modal-meta">{activePet.breed} &bull; {activePet.age}</p>
@@ -119,9 +131,16 @@ function Home() {
                 {activePet.traits.map((trait, i) => <span key={i} className="trait-pill">{trait}</span>)}
               </div>
               <p className="profile-modal-bio">{activePet.bio}</p>
-              <button className="btn adopt-modal-btn w-100" onClick={() => goToAdopt(activePet)}>
-                Adopt {activePet.name} <i className="fa-solid fa-arrow-right ms-2"></i>
-              </button>
+              {user ? (
+                <button className="btn adopt-modal-btn w-100" onClick={() => goToAdopt(activePet)}>
+                  Adopt {activePet.name} <i className="fa-solid fa-arrow-right ms-2"></i>
+                </button>
+              ) : (
+                <div className="modal-login-prompt">
+                  <i className="fa-solid fa-lock me-2"></i>
+                  <span>Please <Link to="/login">login</Link> or <Link to="/signup">sign up</Link> to adopt {activePet.name}</span>
+                </div>
+              )}
             </div>
           </div>
         </div>
@@ -168,7 +187,7 @@ function Home() {
                   <div className="review-content relative-content">
                     <p className="review-text">"{review.text}"</p>
                     <div className="reviewer-info mt-4">
-                      <img src={review.image} alt={review.name} className="reviewer-img" />
+                      <img src={review.image} alt={review.name} className="reviewer-img" onError={(e) => { e.target.onerror = null; e.target.src = placeholderFor(review.name); }} />
                       <div className="reviewer-details">
                         <h5 className="reviewer-name mb-0">{review.name}</h5>
                         <small className="reviewer-pet text-muted">{review.petType}</small>

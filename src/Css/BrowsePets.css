@@ -291,3 +291,22 @@
 .adopt-modal-btn:hover {
     background-color: #004d4f !important;
 }
+
+/* Login gate inside modal */
+.modal-login-prompt {
+    background: #e8f3ef;
+    border: 1px solid #6ee7b7;
+    color: #065f46;
+    padding: 13px 16px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+.modal-login-prompt a {
+    color: #006064;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.modal-login-prompt a:hover { text-decoration: underline; }

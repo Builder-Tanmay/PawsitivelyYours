@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, Link } from 'react-router-dom';
+import { useAuth } from '../context/AuthContext';
 import '../Css/BrowsePets.css';
 
 const rawPets = [
@@ -27,8 +28,20 @@ const rawPets = [
 
 const allPetsData = rawPets;
 
+// If a photo fails to load, fall back to a clean themed placeholder
+// labeled with that exact pet's breed — never swaps to an unrelated animal.
+const placeholderFor = (breed) => {
+  const svg = `<svg xmlns='http://www.w3.org/2000/svg' width='600' height='600'>
+    <rect width='100%' height='100%' fill='#e8f3ef'/>
+    <text x='50%' y='46%' font-family='sans-serif' font-size='90' text-anchor='middle' fill='#006064'>🐾</text>
+    <text x='50%' y='62%' font-family='sans-serif' font-size='32' text-anchor='middle' fill='#006064'>${breed}</text>
+  </svg>`;
+  return `data:image/svg+xml;utf8,${encodeURIComponent(svg)}`;
+};
+
 function BrowsePets() {
   const navigate = useNavigate();
+  const { user } = useAuth();
   const [activeFilter, setActiveFilter] = useState('All');
   const [activePet, setActivePet] = useState(null);
 
@@ -38,6 +51,10 @@ function BrowsePets() {
 
   const goToAdopt = (pet) => {
     setActivePet(null);
+    if (!user) {
+      navigate('/login', { state: { from: { pathname: '/adopt' } } });
+      return;
+    }
     navigate('/adopt', { state: { pet } });
   };
 
@@ -81,7 +98,7 @@ function BrowsePets() {
               <div key={pet.id} className="col-12 col-sm-6 col-lg-3">
                 <div className="browse-card h-100">
                   <div className="browse-image-wrapper">
-                    <img src={pet.image} alt={pet.name} className="browse-image" />
+                    <img src={pet.image} alt={pet.name} className="browse-image" onError={(e) => { e.target.onerror = null; e.target.src = placeholderFor(pet.breed); }} />
                     <div className="gender-badge">
                       <i className={`fa-solid ${pet.gender === 'Male' ? 'fa-mars text-primary' : 'fa-venus text-danger'}`}></i>
                     </div>
@@ -118,7 +135,7 @@ function BrowsePets() {
             <button className="profile-modal-close" onClick={() => setActivePet(null)}>
               <i className="fa-solid fa-xmark"></i>
             </button>
-            <img src={activePet.image} alt={activePet.name} className="profile-modal-img" />
+            <img src={activePet.image} alt={activePet.name} className="profile-modal-img" onError={(e) => { e.target.onerror = null; e.target.src = placeholderFor(activePet.breed); }} />
             <div className="profile-modal-body">
               <h3>{activePet.name}</h3>
               <p className="profile-modal-meta">{activePet.breed} &bull; {activePet.age} &bull; {activePet.gender}</p>
@@ -126,9 +143,16 @@ function BrowsePets() {
                 {activePet.traits.map((trait, i) => <span key={i} className="trait-tag">{trait}</span>)}
               </div>
               <p className="profile-modal-bio">{activePet.bio}</p>
-              <button className="btn adopt-modal-btn w-100" onClick={() => goToAdopt(activePet)}>
-                Adopt {activePet.name} <i className="fa-solid fa-arrow-right ms-2"></i>
-              </button>
+              {user ? (
+                <button className="btn adopt-modal-btn w-100" onClick={() => goToAdopt(activePet)}>
+                  Adopt {activePet.name} <i className="fa-solid fa-arrow-right ms-2"></i>
+                </button>
+              ) : (
+                <div className="modal-login-prompt">
+                  <i className="fa-solid fa-lock me-2"></i>
+                  <span>Please <Link to="/login" state={{ from: { pathname: '/adopt' } }}>login</Link> or <Link to="/signup">sign up</Link> to adopt {activePet.name}</span>
+                </div>
+              )}
             </div>
           </div>
         </div>

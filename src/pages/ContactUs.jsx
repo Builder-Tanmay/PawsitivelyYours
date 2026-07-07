@@ -18,6 +18,7 @@ function Contact() {
             <img 
               src="https://images.unsplash.com/photo-1598133894008-61f7fdb8cc3a?auto=format&fit=crop&w=800&h=600&q=80" 
               alt="Happy pet owner" 
+              onError={(e) => { e.target.onerror = null; e.target.src = 'https://images.unsplash.com/photo-1583512603805-3cc6b41f3edb?auto=format&fit=crop&w=800&h=600&q=80'; }}
             />
           </div>
         </div>
